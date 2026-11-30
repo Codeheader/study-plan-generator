@@ -1,0 +1,12 @@
+{
+  "exam_date": "2026-12-20",
+  "hours_per_day": 4,
+  "subjects": [
+    {"name": "Machine Learning", "difficulty": 4,
+     "topics": ["Regression", "Classification", "Ensemble Methods", "Neural Networks", "Evaluation Metrics"]},
+    {"name": "Data Visualization", "difficulty": 2,
+     "topics": ["Chart Selection", "Matplotlib", "Dashboards"]},
+    {"name": "Data Science", "difficulty": 3,
+     "topics": ["Data Cleaning", "EDA", "Feature Engineering", "Statistics"]}
+  ]
+}
